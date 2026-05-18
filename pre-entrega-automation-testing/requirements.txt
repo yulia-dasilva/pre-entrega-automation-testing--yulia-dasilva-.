@@ -1,0 +1,8 @@
+# requirements.txt
+# Lista de librerías (dependencias) necesarias para este proyecto.
+# Para instalarlas, ejecutá en la terminal:
+#   pip install -r requirements.txt
+
+selenium==4.32.0          # Librería para automatizar el navegador
+pytest==8.3.5             # Framework para ejecutar las pruebas
+pytest-html==4.1.1        # Plugin para generar reportes HTML de los tests

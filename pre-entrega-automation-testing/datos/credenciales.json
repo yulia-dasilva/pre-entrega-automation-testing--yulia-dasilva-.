@@ -1,0 +1,25 @@
+{
+  "descripcion": "Archivo de credenciales y datos de prueba para SauceDemo",
+  "nota": "Este archivo centraliza los datos usados en los tests. En un proyecto real, las contraseñas no se guardarían en texto plano.",
+  "usuarios": {
+    "valido": {
+      "usuario": "standard_user",
+      "password": "secret_sauce",
+      "descripcion": "Usuario estándar con acceso completo"
+    },
+    "bloqueado": {
+      "usuario": "locked_out_user",
+      "password": "secret_sauce",
+      "descripcion": "Usuario bloqueado - no puede hacer login"
+    }
+  },
+  "urls": {
+    "login": "https://www.saucedemo.com",
+    "inventario": "https://www.saucedemo.com/inventory.html",
+    "carrito": "https://www.saucedemo.com/cart.html"
+  },
+  "textos_esperados": {
+    "titulo_inventario": "Products",
+    "titulo_pagina": "Swag Labs"
+  }
+}

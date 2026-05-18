@@ -1,0 +1,30 @@
+# .gitignore
+# Este archivo le dice a Git qué archivos NO debe subir al repositorio.
+# Los archivos listados acá son ignorados completamente por Git.
+
+# Entorno virtual de Python (se genera localmente, no se sube a GitHub)
+venv/
+env/
+.env/
+.venv/
+
+# Archivos de caché de Python (se generan automáticamente)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Carpeta de reportes HTML (se generan al ejecutar los tests)
+# Podés elegir subirlos o no. Por ahora los ignoramos.
+reports/reporte.html
+reports/*.html
+
+# Archivos del sistema operativo (no son parte del proyecto)
+.DS_Store          # macOS
+Thumbs.db          # Windows
+
+# Configuración de VSCode (opcional subirla)
+.vscode/
+
+# Archivos de pytest
+.pytest_cache/
